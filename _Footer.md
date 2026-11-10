@@ -1,0 +1,1 @@
+Give your donations to Dawat-e-Islami. Your [Donation](https://donation.dawateislami.net/) can be utilized in any permissible, religious, reformative, welfare, spiritual, benevolent, charitable and income-generating lawful and secure work so that the increasing expenses can be met.
